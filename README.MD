@@ -1,8 +1,4 @@
-Here's a full `README.md` for the project:
 
----
-
-```markdown
 # 📁 Organize GUI
 
 A simple, cross-platform desktop app for **rule-based file organization** — inspired by
